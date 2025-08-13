@@ -5,7 +5,59 @@
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
         <meta name="description" content="Pusat bimbingan belajar persiapan masuk TNI/Polri dan Kedinasan" />
         <meta name="author" content="LKP Cakra Krisna Manggala" />
+        <meta name="google-site-verification" content="zsUkUrSq12zziEFTikZOBv3WluDQWamhuKj_y8ZgKUU" />
         <title>Cakra Krisna Manggala - Pusat Bimbingan Belajar Persiapan Masuk TNI Polri dan Kedinasan di Banyuwangi dan Jember</title>
+        
+        <meta name="dc.title" content="Cakra Krisna Manggala">
+    <meta name="dc.description"
+        content="Cakra Krisna Manggala adalah Lembaga Kursus dan Pelatihan Pusat Bimbingan Belajar Persiapan Masuk TNI Polri dan Kedinasan di daerah Banyuwangi dan Jember.">
+    <meta name="dc.relation" content="https://cakrakrisnamanggala.id/">
+    <meta name="dc.source" content="https://cakrakrisnamanggala.id/">
+    <meta name="dc.language" content="id_ID">
+    <meta name="description"
+        content="Cakra Krisna Manggala adalah Lembaga Kursus dan Pelatihan Pusat Bimbingan Belajar Persiapan Masuk TNI Polri dan Kedinasan di daerah Banyuwangi dan Jember.">
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name="bingbot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <link rel="canonical" href="https://cakrakrisnamanggala.id/">
+    <script type="application/ld+json">
+    {
+        "@context": "https:\/\/schema.org",
+        "@type": "WebSite",
+        "name": "Cakra Krisna Manggala",
+        "alternateName": "Cakra Krisna Manggala",
+        "description": "Pemimipin yang Kuat, Cerdas dan Bijaksana",
+        "url": "https:\/\/cakrakrisnamanggala.id",
+        "potentialAction": {
+            "@type": "SearchAction",
+            "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https:\/\/cakrakrisnamanggala.id\/?s={search_term_string}"
+            },
+            "query-input": "required name=search_term_string"
+        }
+    }
+    </script>
+    <meta property="og:url" content="https://cakrakrisnamanggala.id/">
+    <meta property="og:site_name" content="Cakra Krisna Manggala">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Cakra Krisna Manggala">
+    <meta property="og:description"
+        content="Cakra Krisna Manggala adalah Lembaga Kursus dan Pelatihan Pusat Bimbingan Belajar Persiapan Masuk TNI Polri dan Kedinasan di daerah Banyuwangi dan Jember.">
+    <meta property="og:image" content="https://cakrakrisnamanggala.id/assets/img/001.jpg">
+    <meta property="og:image:secure_url" content="https://cakrakrisnamanggala.id/assets/img/001.jpg">
+    <meta property="og:image:width" content="1640">
+    <meta property="og:image:height" content="856">
+    <meta property="og:image:alt" content="meta beranda">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Cakra Krisna Manggala">
+    <meta name="twitter:description"
+        content="Cakra Krisna Manggala adalah Lembaga Kursus dan Pelatihan Pusat Bimbingan Belajar Persiapan Masuk TNI Polri dan Kedinasan di daerah Banyuwangi dan Jember.">
+    <meta name="twitter:image" content="https://cakrakrisnamanggala.id/assets/img/favicon.ico">
+        
+        
         <link rel="icon" type="image/x-icon" href="{{asset('assets/img/favicon.ico')}}" />
         <!-- Font Awesome icons (free version)-->
         <script src="https://use.fontawesome.com/releases/v5.15.1/js/all.js" crossorigin="anonymous"></script>
@@ -46,14 +98,24 @@
                         <li class="nav-item"><a class="nav-link " href="{{route('dokumentasi')}}">Dokumentasi</a></li>
                         <li class="nav-item"><a class="nav-link" href="{{route('alumni')}}">Alumni</a></li>
                         <li class="nav-item"><a class="nav-link" href="{{route('info')}}">Informasi</a></li>
-                        <li class="nav-item"><a class="nav-link" href="https://elearning.cakrakrisnamanggala.com/petunjuk-pendaftaran">Pendaftaran</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            Kalkulator
+                            </a>
+                            <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <a class="dropdown-item" href="{{route('kalkulator-hasil-test-polri')}}">Hasil Test Polri</a>
+                            <a class="dropdown-item" href="{{route('kalkulator-jasmani-polri')}}">Kalkulator Jasmani Polri</a>
+                            <a class="dropdown-item" href="{{route('kalkulator-jasmani-tni')}}">Kalkulator Jasmani TNI</a>
+                            </div>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="https://elearning.cakrakrisnamanggala.id/petunjuk-pendaftaran">Pendaftaran</a></li>
                         {{-- <li class="nav-item"><a class="nav-link" href="{{route('kontak')}}">Hubungi Kami</a></li> --}}
                     </ul>
                 </div>
             </div>
         </nav>
         @yield('content')
-        @include('sweetalert::alert')
+        {{-- @include('sweetalert::alert') --}}
 
     <!-- Footer-->
     <footer class="footer py-4">
@@ -61,8 +123,8 @@
             <div class="row align-items-center">
                 <div class="col-lg-4 text-lg-left">
                     <h6>Hubungi Kami :</h6>
-                    <a href="https://wa.link/gx3ykf" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm"><i class="fab fa-whatsapp"></i> Genteng</a>
-                    <a href="https://wa.link/rf6r7i" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm"><i class="fab fa-whatsapp"></i> Banyuwangi</a>
+                    <a href="https://wa.link/7f8cs0" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm"><i class="fab fa-whatsapp"></i> Genteng</a>
+                    <a href="https://wa.me/6285792005081?text=Halo%20saya%20dengan%20nama%20%22%20%22%2C%20saya%20ingin%20bertanya%20tentang%20Cakra%20Krisna%20Manggala%20-%20Markas%20Banyuwangi" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm"><i class="fab fa-whatsapp"></i> Banyuwangi</a>
                     <a href="https://wa.link/eeb3xj" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm"><i class="fab fa-whatsapp"></i> Jember</a>
 
                 </div>

@@ -39,14 +39,24 @@
                         <li class="nav-item"><a class="nav-link" href="{{route('dokumentasi')}}">Dokumentasi</a></li>
                         <li class="nav-item"><a class="nav-link" href="{{route('alumni')}}">Alumni</a></li>
                         <li class="nav-item"><a class="nav-link" href="{{route('info')}}">Informasi</a></li>
-                        <li class="nav-item"><a class="nav-link" href="https://elearning.cakrakrisnamanggala.com/petunjuk-pendaftaran">Pendaftaran</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            Kalkulator
+                            </a>
+                            <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <a class="dropdown-item" href="{{route('kalkulator-hasil-test-polri')}}">Hasil Test Polri</a>
+                            <a class="dropdown-item" href="{{route('kalkulator-jasmani-polri')}}">Kalkulator Jasmani Polri</a>
+                            <a class="dropdown-item" href="{{route('kalkulator-jasmani-tni')}}">Kalkulator Jasmani TNI</a>
+                            </div>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="https://elearning.cakrakrisnamanggala.id/petunjuk-pendaftaran">Pendaftaran</a></li>
                         {{-- <li class="nav-item"><a class="nav-link" href="{{route('kontak')}}">Hubungi Kami</a></li> --}}
                     </ul>
                 </div>
             </div>
         </nav>
         @yield('content')
-        @include('sweetalert::alert')
+        {{-- @include('sweetalert::alert') --}}
     <!-- Footer-->
     <footer class="footer py-4">
         <div class="container-fluid">
@@ -54,7 +64,7 @@
                 <div class="col-lg-4 text-lg-left">
                     <h6>Hubungi Kami :</h6>
                     <a href="https://wa.link/gx3ykf" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm"><i class="fab fa-whatsapp"></i> Genteng</a>
-                    <a href="https://wa.link/rf6r7i" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm"><i class="fab fa-whatsapp"></i> Banyuwangi</a>
+                    <a href="https://wa.me/6285792005081?text=Halo%20saya%20dengan%20nama%20%22%20%22%2C%20saya%20ingin%20bertanya%20tentang%20Cakra%20Krisna%20Manggala%20-%20Markas%20Banyuwangi" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm"><i class="fab fa-whatsapp"></i> Banyuwangi</a>
                     <a href="https://wa.link/eeb3xj" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm"><i class="fab fa-whatsapp"></i> Jember</a>
 
                 </div>
